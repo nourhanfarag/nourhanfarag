@@ -1,31 +1,45 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Nourhan Farag — AIOps, DevOps and MLOps. From infrastructure to intelligent systems." />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nourhan-farag173/)
-  [![Projects](https://img.shields.io/badge/Portfolio-Explore-0F766E?style=flat-square&logo=github&logoColor=white)](#selected-projects)
+<img src="assets/glass-hero.svg" width="100%" alt="Nourhan Farag — AIOps, DevOps and MLOps. Cloud infrastructure, automation, observability and reliable AI systems." />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nourhan-farag173/)
+[![Projects](https://img.shields.io/badge/Portfolio-Explore-7462B9?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
+
 </div>
 
 ## About me
 
-I'm a Computer and Communication Engineering graduate from Benha University, currently pursuing AIOps training at NTI and working as a Machine Learning Intern at FlyRank.
+I'm a Computer and Communication Engineering graduate from Benha University, currently pursuing AIOps training at the National Telecommunication Institute (NTI) and working as a Machine Learning Intern at FlyRank.
 
-I enjoy connecting infrastructure, automation and machine learning, with an emphasis on reproducible workflows, observability and reliable systems.
+I'm interested in the intersection of cloud infrastructure, automation and machine learning — building reliable systems through reproducible workflows, observability and thoughtful engineering.
 
-- **AIOps:** infrastructure monitoring, observability and intelligent IT operations.
-- **DevOps:** Linux, cloud infrastructure, container orchestration and CI/CD.
-- **MLOps:** experiment tracking, model evaluation, serving and deployment.
+## Core focus
 
-<img src="assets/loop.svg" width="100%" alt="Illustrative engineering loop: Build, Deploy, Observe, Improve." />
+<img src="assets/glass-focus.svg" width="100%" alt="AIOps: monitoring and observability. DevOps: infrastructure and delivery automation. MLOps: machine learning workflows and model serving." />
 
 ## Technical toolkit
 
-<img src="assets/toolkit.svg" width="100%" alt="LINUX &amp; INFRASTRUCTURE: Red Hat System Administration I &amp; II; Networking Fundamentals; Virtualization / Nginx. DEVOPS &amp; CLOUD: Docker / Kubernetes / Git; GitHub Actions / Jenkins / CI/CD; AWS / Terraform / Ansible; REST APIs. OBSERVABILITY &amp; MONITORING: Prometheus / Grafana; Loki / OpenTelemetry. PROGRAMMING: Python / Java; SQL / C++. MLOPS / LIFECYCLE: Python Packaging / Experiment Tracking; Model &amp; Data Versioning; Model Serving &amp; Deployment; Model Serialization: Pickle, Joblib, ONNX. MLOPS / TOOLCHAIN: MLflow / DVC; Apache Airflow / FastAPI. AI &amp; MACHINE LEARNING: Supervised &amp; Unsupervised Learning; Feature Engineering / Model Evaluation; Deep Learning / NLP. TESTING &amp; AUTOMATION: pytest / Selenium WebDriver; TestNG / Allure; Page Object Model (POM)." />
+<img src="assets/glass-toolkit.svg" width="100%" alt="Technical skills grouped into Linux and infrastructure, DevOps and cloud, observability, programming, MLOps lifecycle and tools, AI and ML, and software testing." />
 
-<sub>Technologies used or studied across training, coursework and personal projects.</sub>
+<sub>Technologies and concepts used or studied across training, coursework and personal projects.</sub>
 
-## Selected projects
+<details>
+<summary><b>View technical skills as text</b></summary>
 
-<img src="assets/projects.svg" width="100%" alt="Project index — Cloud, ML and automation." />
+| Area | Skills |
+| --- | --- |
+| Linux & Infrastructure | Red Hat System Administration I & II, Networking Fundamentals, Virtualization, Nginx |
+| DevOps & Cloud | Docker, Kubernetes, Git, GitHub Actions, Jenkins, CI/CD, AWS, Terraform, Ansible, REST APIs |
+| Observability & Monitoring | Prometheus, Grafana, Loki, OpenTelemetry |
+| Programming | Python, Java, SQL, C++ |
+| MLOps Lifecycle | Python Packaging, Experiment Tracking, Model & Data Versioning, Model Serving & Deployment, Model Serialization: Pickle, Joblib, ONNX |
+| MLOps Toolchain | MLflow, DVC, Apache Airflow, FastAPI |
+| AI & Machine Learning | Supervised & Unsupervised Learning, Feature Engineering, Model Evaluation, Deep Learning, NLP |
+| Software Testing & Automation | pytest, Selenium WebDriver, TestNG, Allure, Page Object Model (POM) |
+
+</details>
+
+## Featured projects
 
 <table>
 <tr>
@@ -33,18 +47,18 @@ I enjoy connecting infrastructure, automation and machine learning, with an emph
 
 ### [AWS Serverless Thumbnail Generator](https://github.com/nourhanfarag/aws-serverless-thumbnail-terraform)
 
-`AWS` · `Terraform` · `Python`
+`Cloud` · `AWS` · `Terraform` · `Python`
 
-Event-driven thumbnail processing with Lambda, S3, SNS and CloudWatch. Infrastructure recreated using Terraform.
+Event-driven thumbnail generation with Lambda, S3, SNS and CloudWatch, with infrastructure recreated using Terraform.
 
 </td>
 <td width="50%" valign="top">
 
 ### [Bank Marketing Subscription Prediction](https://github.com/nourhanfarag/bank-marketing-subscription-prediction)
 
-`Python` · `scikit-learn` · `ML`
+`Machine Learning` · `Python` · `scikit-learn`
 
-Leakage-aware ML pipeline using temporal validation, model evaluation and failure analysis.
+Leakage-aware ML pipeline with temporal validation, evaluation and failure analysis.
 
 </td>
 </tr>
@@ -55,16 +69,16 @@ Leakage-aware ML pipeline using temporal validation, model evaluation and failur
 
 `MLOps` · `Model serving` · `Testing`
 
-Production-oriented ML mini projects and reproducible workflows. **In progress.**
+Production-oriented mini projects focused on reproducible workflows and model deployment. **In progress.**
 
 </td>
 <td width="50%" valign="top">
 
 ### [Data Insight & Decision Agent](https://github.com/nourhanfarag/data-insight-agent)
 
-`Python` · `AI Agents` · `Data analysis`
+`AI Agents` · `Python` · `Data analysis`
 
-AI agent architecture combining deterministic analysis, validation and evidence-grounded reporting.
+Agent architecture combining deterministic analysis, safety validation and evidence-grounded reporting.
 
 </td>
 </tr>
@@ -75,28 +89,33 @@ AI agent architecture combining deterministic analysis, validation and evidence-
 
 `Java` · `Selenium` · `TestNG` · `GitHub Actions`
 
-Reusable test automation framework with parallel-safe execution, failure evidence capture and Allure reporting.
+Reusable test framework with parallel-safe execution, failure evidence capture, Allure reporting and CI.
 
 </td>
 </tr>
 </table>
 
-## Education & credentials
+## Education & training
 
-| Education / training | Organization |
+| Program | Institution |
 | --- | --- |
-| AIOps Engineer Training (ongoing) | National Telecommunication Institute (NTI) |
+| AIOps Engineer Training · ongoing | National Telecommunication Institute (NTI) |
 | B.Sc. Computer and Communication Engineering | Benha University |
 | MLOps Practitioner Course | MLOps MENA Community |
 | Machine Learning Diploma | Digital Egypt Pioneers Initiative (DEPI) |
 
-**Selected credentials:** [Red Hat System Administration I (RH124)](https://www.credly.com/badges/db9c2828-8e04-460b-b9e2-add00623dda6) · ISTQB CTFL · Anthropic AI & Claude Technical Training · AWS Educate badges.
+## Selected credentials
+
+- [Red Hat System Administration I (RH124)](https://www.credly.com/badges/db9c2828-8e04-460b-b9e2-add00623dda6) — training credential
+- ISTQB Certified Tester — Foundation Level (CTFL)
+- Anthropic AI & Claude Technical Training
+- AWS Educate badges
 
 ---
 
 <div align="center">
 
-**Build thoughtfully. Automate reliably. Keep learning.**
+<img src="assets/glass-footer.svg" width="100%" alt="Build with purpose. Learn continuously." />
 
 [Let's connect on LinkedIn](https://www.linkedin.com/in/nourhan-farag173/)
 
