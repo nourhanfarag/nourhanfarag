@@ -19,7 +19,7 @@ I enjoy connecting infrastructure, automation and machine learning, with an emph
 
 ## Technical toolkit
 
-<img src="assets/toolkit.svg" width="100%" alt="Linux, Bash, Nginx, Docker, Kubernetes; AWS, Terraform, Ansible, Jenkins, GitHub Actions, Git; Prometheus, Grafana, PromQL, Loki, OpenTelemetry; Python, SQL, scikit-learn, MLflow, W&B, DVC, FastAPI, Apache Airflow." />
+<img src="assets/toolkit.svg" width="100%" alt="LINUX &amp; INFRASTRUCTURE: Red Hat System Administration I &amp; II; Networking Fundamentals; Virtualization / Nginx. DEVOPS &amp; CLOUD: Docker / Kubernetes / Git; GitHub Actions / Jenkins / CI/CD; AWS / Terraform / Ansible; REST APIs. OBSERVABILITY &amp; MONITORING: Prometheus / Grafana; Loki / OpenTelemetry. PROGRAMMING: Python / Java; SQL / C++. MLOPS / LIFECYCLE: Python Packaging / Experiment Tracking; Model &amp; Data Versioning; Model Serving &amp; Deployment; Model Serialization: Pickle, Joblib, ONNX. MLOPS / TOOLCHAIN: MLflow / DVC; Apache Airflow / FastAPI. AI &amp; MACHINE LEARNING: Supervised &amp; Unsupervised Learning; Feature Engineering / Model Evaluation; Deep Learning / NLP. TESTING &amp; AUTOMATION: pytest / Selenium WebDriver; TestNG / Allure; Page Object Model (POM)." />
 
 <sub>Technologies used or studied across training, coursework and personal projects.</sub>
 
